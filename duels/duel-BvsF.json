@@ -1,0 +1,86 @@
+{
+ "x": "A",
+ "y": "B",
+ "calls": [
+  {
+   "order": [
+    "A",
+    "B"
+   ],
+   "winner": "A",
+   "margin": 2,
+   "deciding_criterion": 1,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "A",
+     "note": "A names a concrete real capability (400ms, sub-penny) while B's text-message analogy could fit many fast chains."
+    },
+    {
+     "criterion": 2,
+     "winner": "A",
+     "note": "A's 400ms and less-than-a-penny are specific and mildly surprising; B relies on familiar analogies."
+    },
+    {
+     "criterion": 3,
+     "winner": "B",
+     "note": "B is shorter and has a snappier repeatable rhythm."
+    },
+    {
+     "criterion": 4,
+     "winner": "tie",
+     "note": "Both describe Solana moving or sending money, not coin price or returns."
+    },
+    {
+     "criterion": 5,
+     "winner": "B",
+     "note": "B is slightly more plain-language for non-crypto readers; A's milliseconds are still clear."
+    }
+   ],
+   "reason": "A wins the first two criteria with a concrete, Solana-specific performance claim; B's catchier phrasing does not outweigh that specificity.",
+   "tokens": 1784
+  },
+  {
+   "order": [
+    "B",
+    "A"
+   ],
+   "winner": "A",
+   "margin": 2,
+   "deciding_criterion": 1,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "B",
+     "note": "B names concrete network performance, while A's text-message comparison is more generic."
+    },
+    {
+     "criterion": 2,
+     "winner": "B",
+     "note": "B's 400 milliseconds and sub-penny fee are specific and mildly surprising; A relies on metaphor."
+    },
+    {
+     "criterion": 3,
+     "winner": "A",
+     "note": "A is shorter and has a more repeatable punchline rhythm."
+    },
+    {
+     "criterion": 4,
+     "winner": "tie",
+     "note": "Both refer to Solana moving or sending money, not to coin price or returns."
+    },
+    {
+     "criterion": 5,
+     "winner": "A",
+     "note": "A is slightly cleaner for non-crypto readers because it avoids numeric technical phrasing."
+    }
+   ],
+   "reason": "B wins the first criterion by making a concrete, Solana-specific performance claim, while A's line is catchier but more generic. A's advantages in rhythm and plainness are not enough to overcome B's stronger specificity.",
+   "tokens": 2205
+  }
+ ],
+ "avg_margin": 2.0,
+ "winner": "A",
+ "n_calls": 2,
+ "total_tokens": 3989
+}
