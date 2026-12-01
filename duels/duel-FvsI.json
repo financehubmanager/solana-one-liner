@@ -1,0 +1,86 @@
+{
+ "x": "A",
+ "y": "B",
+ "calls": [
+  {
+   "order": [
+    "A",
+    "B"
+   ],
+   "winner": "B",
+   "margin": 2,
+   "deciding_criterion": 1,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "B",
+     "note": "B names concrete throughput and sub-cent fees; A's speed/fee claim is less specific and could fit many chains."
+    },
+    {
+     "criterion": 2,
+     "winner": "B",
+     "note": "B's 'thousands per second' and 'boring' are more specific and surprising; A's dot image is clever but generic."
+    },
+    {
+     "criterion": 3,
+     "winner": "A",
+     "note": "A is shorter and has a snappier, more repeatable rhythm."
+    },
+    {
+     "criterion": 4,
+     "winner": "tie",
+     "note": "Both pitch the Solana network itself, not the token or price."
+    },
+    {
+     "criterion": 5,
+     "winner": "tie",
+     "note": "Both are largely jargon-free and readable to outsiders."
+    }
+   ],
+   "reason": "B wins the top criteria by naming concrete throughput and sub-cent fees, making it more specific and surprising than A's generic speed/fee image; A's brevity is not enough to overcome that.",
+   "tokens": 3160
+  },
+  {
+   "order": [
+    "B",
+    "A"
+   ],
+   "winner": "B",
+   "margin": 2,
+   "deciding_criterion": 1,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "A",
+     "note": "A names concrete network performance: thousands of payments per second at sub-cent cost."
+    },
+    {
+     "criterion": 2,
+     "winner": "A",
+     "note": "A's throughput and fee figures are more specific than B's text-message and dot metaphors."
+    },
+    {
+     "criterion": 3,
+     "winner": "B",
+     "note": "B is shorter and has a punchier, more repeatable rhythm."
+    },
+    {
+     "criterion": 4,
+     "winner": "tie",
+     "note": "Both refer to Solana as the network doing the work, not to price or returns."
+    },
+    {
+     "criterion": 5,
+     "winner": "tie",
+     "note": "Both are readable for non-crypto readers with minimal jargon."
+    }
+   ],
+   "reason": "A wins on the top criteria because it states a concrete Solana capability with specific throughput and fee details, while B relies more on vivid but less precise comparisons.",
+   "tokens": 1862
+  }
+ ],
+ "avg_margin": -2.0,
+ "winner": "B",
+ "n_calls": 2,
+ "total_tokens": 5022
+}
