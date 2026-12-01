@@ -1,0 +1,86 @@
+{
+ "x": "A",
+ "y": "B",
+ "calls": [
+  {
+   "order": [
+    "A",
+    "B"
+   ],
+   "winner": "A",
+   "margin": 3,
+   "deciding_criterion": 1,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "A",
+     "note": "A gives a concrete Solana transfer outcome; B's text-message speed claim is more generic."
+    },
+    {
+     "criterion": 2,
+     "winner": "A",
+     "note": "A cites half a second and less than a cent; B relies on a metaphor."
+    },
+    {
+     "criterion": 3,
+     "winner": "tie",
+     "note": "Both are compact and repeatable, with similar word counts."
+    },
+    {
+     "criterion": 4,
+     "winner": "tie",
+     "note": "Both name Solana and avoid coin or price promises."
+    },
+    {
+     "criterion": 5,
+     "winner": "tie",
+     "note": "Both are plain-language and free of crypto jargon."
+    }
+   ],
+   "reason": "A wins on the first criterion because it makes Solana's real fast-and-cheap transfer behavior concrete, while B's phrasing is more generic and metaphorical.",
+   "tokens": 2204
+  },
+  {
+   "order": [
+    "B",
+    "A"
+   ],
+   "winner": "A",
+   "margin": 3,
+   "deciding_criterion": 1,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "B",
+     "note": "B gives a concrete remittance use case and performance; A is more generic fast/cheap."
+    },
+    {
+     "criterion": 2,
+     "winner": "B",
+     "note": "B cites half a second and less than a cent; A relies on metaphor without specifics."
+    },
+    {
+     "criterion": 3,
+     "winner": "A",
+     "note": "A is shorter and more rhythmic; B is still concise but longer."
+    },
+    {
+     "criterion": 4,
+     "winner": "tie",
+     "note": "Both refer to the Solana network, not the coin, price, or returns."
+    },
+    {
+     "criterion": 5,
+     "winner": "tie",
+     "note": "Both are plain-language and avoid crypto jargon."
+    }
+   ],
+   "reason": "B wins on the first criterion because it names a concrete real-world use and specific performance, while A's fast/cheap claim is more generic; A's brevity does not outweigh that.",
+   "tokens": 2036
+  }
+ ],
+ "avg_margin": 3.0,
+ "winner": "A",
+ "n_calls": 2,
+ "total_tokens": 4240
+}
