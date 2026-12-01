@@ -1,0 +1,86 @@
+{
+ "x": "A",
+ "y": "B",
+ "calls": [
+  {
+   "order": [
+    "A",
+    "B"
+   ],
+   "winner": "A",
+   "margin": 2,
+   "deciding_criterion": 2,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "tie",
+     "note": "Both name Solana and describe a real network use case: fast, cheap transfers."
+    },
+    {
+     "criterion": 2,
+     "winner": "A",
+     "note": "A gives concrete half-second and sub-cent figures; B's napkin/barista comparisons are vivid but less precise."
+    },
+    {
+     "criterion": 3,
+     "winner": "B",
+     "note": "B is slightly more rhythmic and memorable, though both are concise."
+    },
+    {
+     "criterion": 4,
+     "winner": "tie",
+     "note": "Both refer to Solana as the network, not to a coin, price, or promised return."
+    },
+    {
+     "criterion": 5,
+     "winner": "tie",
+     "note": "Both are plain-language and readable to non-crypto readers."
+    }
+   ],
+   "reason": "A wins because its pitch is more specific and surprising with concrete half-second and sub-cent claims; B is vivid but less precise. The first differing criterion is specificity/surprise, and B's better rhythm does not outweigh it.",
+   "tokens": 2974
+  },
+  {
+   "order": [
+    "B",
+    "A"
+   ],
+   "winner": "A",
+   "margin": 3,
+   "deciding_criterion": 1,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "B",
+     "note": "B names a concrete use case and real performance, while A is more metaphorical."
+    },
+    {
+     "criterion": 2,
+     "winner": "B",
+     "note": "B's half-second and less-than-a-cent details are specific and slightly surprising."
+    },
+    {
+     "criterion": 3,
+     "winner": "A",
+     "note": "A is punchier and easier to repeat, though B is still concise."
+    },
+    {
+     "criterion": 4,
+     "winner": "tie",
+     "note": "Both refer to Solana itself, not the coin, price, or returns."
+    },
+    {
+     "criterion": 5,
+     "winner": "tie",
+     "note": "Both are readable in plain language for non-crypto readers."
+    }
+   ],
+   "reason": "B wins on the first criterion because it gives a clearer, more concrete Solana pitch with specific performance details, while A's napkin line is memorable but vaguer.",
+   "tokens": 2286
+  }
+ ],
+ "avg_margin": 2.5,
+ "winner": "A",
+ "n_calls": 2,
+ "total_tokens": 5260
+}
