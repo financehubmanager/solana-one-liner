@@ -1,0 +1,86 @@
+{
+ "x": "A",
+ "y": "B",
+ "calls": [
+  {
+   "order": [
+    "A",
+    "B"
+   ],
+   "winner": "A",
+   "margin": 2,
+   "deciding_criterion": 1,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "A",
+     "note": "A gives a concrete money-movement speed and cost; B is real but less exact and more slogan-like."
+    },
+    {
+     "criterion": 2,
+     "winner": "A",
+     "note": "400 ms and sub-penny are sharper, more surprising specifics than 'thousands' and 'boring'."
+    },
+    {
+     "criterion": 3,
+     "winner": "B",
+     "note": "B has a tighter, repeatable punchline with 'boring, and that's the point'."
+    },
+    {
+     "criterion": 4,
+     "winner": "tie",
+     "note": "Both point to Solana/network, not coin price or returns."
+    },
+    {
+     "criterion": 5,
+     "winner": "A",
+     "note": "A's bank-screen comparison is immediately clear to non-crypto readers; B's 'boring' framing needs a beat more interpretation."
+    }
+   ],
+   "reason": "A wins because its pitch states a concrete Solana capability\u2014400 ms transfers for under a penny\u2014more sharply than B's vaguer 'thousands' claim; B's memorable rhythm is not enough to overcome that.",
+   "tokens": 2822
+  },
+  {
+   "order": [
+    "B",
+    "A"
+   ],
+   "winner": "A",
+   "margin": 2,
+   "deciding_criterion": 2,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "tie",
+     "note": "Both name Solana and cite a real network capability: high throughput/low fees vs. fast cheap transfers."
+    },
+    {
+     "criterion": 2,
+     "winner": "B",
+     "note": "B gives a sharper, more surprising spec (about 400 ms for under a penny) and a concrete bank-screen comparison."
+    },
+    {
+     "criterion": 3,
+     "winner": "A",
+     "note": "A has the more repeatable rhythm, though B is slightly shorter."
+    },
+    {
+     "criterion": 4,
+     "winner": "tie",
+     "note": "Both refer to Solana as a network/transfer system, not to coin price or returns."
+    },
+    {
+     "criterion": 5,
+     "winner": "B",
+     "note": "B is more immediately plain to a non-crypto reader via the bank-processing analogy."
+    }
+   ],
+   "reason": "B wins on the first meaningful difference: its pitch is more specific and slightly surprising, with a concrete 400 ms/under-a-penny claim and a relatable bank comparison. A is clever and rhythmic, but its numbers are less precise and its 'boring' framing is more slogan-like.",
+   "tokens": 3868
+  }
+ ],
+ "avg_margin": 2.0,
+ "winner": "A",
+ "n_calls": 2,
+ "total_tokens": 6690
+}
