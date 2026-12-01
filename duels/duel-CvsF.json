@@ -1,0 +1,86 @@
+{
+ "x": "A",
+ "y": "B",
+ "calls": [
+  {
+   "order": [
+    "A",
+    "B"
+   ],
+   "winner": "A",
+   "margin": 2,
+   "deciding_criterion": 2,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "tie",
+     "note": "Both entries effectively highlight Solana's real network strengths of near-instant speed and sub-cent fees."
+    },
+    {
+     "criterion": 2,
+     "winner": "A",
+     "note": "Entry A uses a vivid, original napkin-and-barista metaphor, whereas Entry B uses the somewhat clich\u00e9 'fast as a text message' comparison."
+    },
+    {
+     "criterion": 3,
+     "winner": "B",
+     "note": "Entry B is slightly shorter and punchier to repeat, though Entry A also has great conversational rhythm."
+    },
+    {
+     "criterion": 4,
+     "winner": "tie",
+     "note": "Both focus entirely on network utility and speed/cost rather than token price or speculation."
+    },
+    {
+     "criterion": 5,
+     "winner": "tie",
+     "note": "Both entries are completely free of crypto jargon and instantly clear to outsiders."
+    }
+   ],
+   "reason": "Entry A wins on Criterion 2 by offering a more specific, surprising, and memorable real-world image (napkin cost and barista timing) compared to Entry B's more generic text-message comparison.",
+   "tokens": 1759
+  },
+  {
+   "order": [
+    "B",
+    "A"
+   ],
+   "winner": "A",
+   "margin": 1,
+   "deciding_criterion": 2,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "tie",
+     "note": "Both entries effectively highlight Solana's core real-world strengths: sub-second speed and sub-cent fees."
+    },
+    {
+     "criterion": 2,
+     "winner": "B",
+     "note": "Comparing transaction fees to the cost of a paper napkin is uniquely creative, concrete, and surprising."
+    },
+    {
+     "criterion": 3,
+     "winner": "A",
+     "note": "Entry A has a slightly tighter, more punchy cadence that rolls off the tongue effortlessly."
+    },
+    {
+     "criterion": 4,
+     "winner": "tie",
+     "note": "Both focus entirely on network utility and transactions rather than tokens or investment returns."
+    },
+    {
+     "criterion": 5,
+     "winner": "tie",
+     "note": "Both completely avoid crypto jargon, using vivid real-world analogies."
+    }
+   ],
+   "reason": "Entry B wins on Criterion 2 because comparing transaction fees to the price of a coffee shop napkin is a surprisingly vivid and relatable concrete visual.",
+   "tokens": 1660
+  }
+ ],
+ "avg_margin": 1.5,
+ "winner": "A",
+ "n_calls": 2,
+ "total_tokens": 3419
+}
