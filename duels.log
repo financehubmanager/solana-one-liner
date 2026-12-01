@@ -1,0 +1,43 @@
+=== DUEL A vs C ===
+duel A vs B: call1 A +2 (k2), call2 A +3 (k1) -> A (avg margin +2.5)
+json: /home/hatch/workspace/makefun/solana-one-liner/duels/duel-AvsC.json
+
+=== DUEL A vs F ===
+duel A vs B: call1 A +3 (k1), call2 A +3 (k1) -> A (avg margin +3.0)
+json: /home/hatch/workspace/makefun/solana-one-liner/duels/duel-AvsF.json
+
+=== DUEL A vs I ===
+duel A vs B: call1 A +3 (k1), call2 A +2 (k1) -> A (avg margin +2.5)
+json: /home/hatch/workspace/makefun/solana-one-liner/duels/duel-AvsI.json
+
+=== DUEL B vs C ===
+duel A vs B: call1 A +2 (k1), call2 A +3 (k1) -> A (avg margin +2.5)
+json: /home/hatch/workspace/makefun/solana-one-liner/duels/duel-BvsC.json
+
+=== DUEL B vs F ===
+duel A vs B: call1 A +2 (k1), call2 A +2 (k1) -> A (avg margin +2.0)
+json: /home/hatch/workspace/makefun/solana-one-liner/duels/duel-BvsF.json
+
+=== DUEL B vs I ===
+duel A vs B: call1 A +2 (k1), call2 A +2 (k2) -> A (avg margin +2.0)
+json: /home/hatch/workspace/makefun/solana-one-liner/duels/duel-BvsI.json
+
+=== DUEL C vs F ===
+    return deepseek_call(prompt, image_paths, model=model)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/makefun/sim-judge/sim-judge.py", line 342, in deepseek_call
+    raise RuntimeError(f"DeepSeek {last_err} (no retry left)")
+RuntimeError: DeepSeek HTTP 503 (no retry left)
+
+=== DUEL C vs I ===
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/ssl.py", line 1104, in read
+    return self._sslobj.read(len, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TimeoutError: The read operation timed out
+
+=== DUEL F vs I ===
+duel A vs B: call1 B +2 (k1), call2 B +2 (k1) -> B (avg margin -2.0)
+json: /home/hatch/workspace/makefun/solana-one-liner/duels/duel-FvsI.json
+
+ALL DUELS DONE
