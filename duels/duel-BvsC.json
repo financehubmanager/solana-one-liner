@@ -1,0 +1,86 @@
+{
+ "x": "A",
+ "y": "B",
+ "calls": [
+  {
+   "order": [
+    "A",
+    "B"
+   ],
+   "winner": "A",
+   "margin": 2,
+   "deciding_criterion": 1,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "A",
+     "note": "A directly pitches a real Solana network capability with concrete speed and cost, while B is more scenario-based and less network-specific."
+    },
+    {
+     "criterion": 2,
+     "winner": "A",
+     "note": "A gives specific, surprising figures: about 400 milliseconds and less than a penny."
+    },
+    {
+     "criterion": 3,
+     "winner": "B",
+     "note": "B has a slightly catchier, more repeatable coffee-and-barista rhythm."
+    },
+    {
+     "criterion": 4,
+     "winner": "tie",
+     "note": "Both refer to Solana as the network, not to coin price or returns."
+    },
+    {
+     "criterion": 5,
+     "winner": "tie",
+     "note": "Both are clean and understandable for non-crypto readers."
+    }
+   ],
+   "reason": "A wins on the first criterion because it states a concrete Solana network capability with specific speed and cost, while B's coffee line is catchy but less precise and could fit other fast, cheap chains.",
+   "tokens": 1938
+  },
+  {
+   "order": [
+    "B",
+    "A"
+   ],
+   "winner": "A",
+   "margin": 3,
+   "deciding_criterion": 1,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "B",
+     "note": "B names a concrete Solana capability, while A's coffee/napkin line could fit many fast, cheap chains."
+    },
+    {
+     "criterion": 2,
+     "winner": "B",
+     "note": "B is more specific and slightly surprising with 400 milliseconds and less than a penny."
+    },
+    {
+     "criterion": 3,
+     "winner": "A",
+     "note": "A has a more memorable, repeatable rhythm, though B is also concise."
+    },
+    {
+     "criterion": 4,
+     "winner": "tie",
+     "note": "Both refer to Solana as the network, not to coin price or returns."
+    },
+    {
+     "criterion": 5,
+     "winner": "tie",
+     "note": "Both are readable for non-crypto readers and avoid heavy jargon."
+    }
+   ],
+   "reason": "B wins on the first criterion because it states a concrete Solana capability\u2014money movement in about 400ms for under a penny\u2014whereas A's vivid coffee line is more generic and could apply to many fast, cheap chains.",
+   "tokens": 2608
+  }
+ ],
+ "avg_margin": 2.5,
+ "winner": "A",
+ "n_calls": 2,
+ "total_tokens": 4546
+}
