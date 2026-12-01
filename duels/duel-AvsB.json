@@ -1,0 +1,86 @@
+{
+ "x": "A",
+ "y": "B",
+ "calls": [
+  {
+   "order": [
+    "A",
+    "B"
+   ],
+   "winner": "A",
+   "margin": 2,
+   "deciding_criterion": 1,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "A",
+     "note": "A gives a concrete remittance use case and a vivid arrival-before-text proof; B is specific but more generic about moving money."
+    },
+    {
+     "criterion": 2,
+     "winner": "tie",
+     "note": "Both are specific and mildly surprising; A's text-message comparison is fresher, while B's 400ms is more exact."
+    },
+    {
+     "criterion": 3,
+     "winner": "B",
+     "note": "B is slightly shorter and has a smoother repeatable rhythm."
+    },
+    {
+     "criterion": 4,
+     "winner": "tie",
+     "note": "Both refer to Solana the network, not the coin or price."
+    },
+    {
+     "criterion": 5,
+     "winner": "A",
+     "note": "A uses plainer phrasing like 'half a second' and 'text saying sent'; B's '400 milliseconds' is slightly more technical."
+    }
+   ],
+   "reason": "A wins on the first criterion because it pitches a real Solana use case with a concrete, memorable image, while B is also strong but more generic about 'moving money.'",
+   "tokens": 3585
+  },
+  {
+   "order": [
+    "B",
+    "A"
+   ],
+   "winner": "A",
+   "margin": 2,
+   "deciding_criterion": 2,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "tie",
+     "note": "Both name Solana and a real network action: moving or sending money fast and cheap."
+    },
+    {
+     "criterion": 2,
+     "winner": "B",
+     "note": "B's 'before your text saying sent does' is more specific and surprising than A's bank-screen comparison."
+    },
+    {
+     "criterion": 3,
+     "winner": "A",
+     "note": "A is shorter and punchier, though B is still memorable."
+    },
+    {
+     "criterion": 4,
+     "winner": "tie",
+     "note": "Both refer to the Solana network itself, not the coin, price, or returns."
+    },
+    {
+     "criterion": 5,
+     "winner": "tie",
+     "note": "Both are plain-language and avoid crypto jargon."
+    }
+   ],
+   "reason": "B wins on the more important specificity and surprise criteria with a concrete, memorable image, while A only edges it on brevity.",
+   "tokens": 3128
+  }
+ ],
+ "avg_margin": 2.0,
+ "winner": "A",
+ "n_calls": 2,
+ "total_tokens": 6713
+}
