@@ -1,0 +1,86 @@
+{
+ "x": "A",
+ "y": "B",
+ "calls": [
+  {
+   "order": [
+    "A",
+    "B"
+   ],
+   "winner": "A",
+   "margin": 3,
+   "deciding_criterion": 1,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "A",
+     "note": "A names a concrete remittance use and vivid speed comparison; B leans on a generic throughput claim and slogan."
+    },
+    {
+     "criterion": 2,
+     "winner": "A",
+     "note": "A's 'before your text saying sent' is specific and surprising; B's 'fast enough to be boring' is more slogan-like."
+    },
+    {
+     "criterion": 3,
+     "winner": "tie",
+     "note": "Both are concise and repeatable, with different rhythmic strengths."
+    },
+    {
+     "criterion": 4,
+     "winner": "tie",
+     "note": "Both refer to Solana as a network, not to coin price or returns."
+    },
+    {
+     "criterion": 5,
+     "winner": "A",
+     "note": "A is more immediately plain to non-crypto readers; B is slightly more abstract."
+    }
+   ],
+   "reason": "A wins on the first two criteria: it gives a concrete remittance use with a surprising, plain-language speed comparison, while B is more of a generic throughput slogan.",
+   "tokens": 2629
+  },
+  {
+   "order": [
+    "B",
+    "A"
+   ],
+   "winner": "A",
+   "margin": 2,
+   "deciding_criterion": 1,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "B",
+     "note": "B names a concrete remittance use and real speed/fee, while A's 'boring' framing is more generic."
+    },
+    {
+     "criterion": 2,
+     "winner": "B",
+     "note": "B's 'before your text saying sent' is a specific, surprising image; A is more slogan-like."
+    },
+    {
+     "criterion": 3,
+     "winner": "tie",
+     "note": "Both are compact and repeatable, with no clear rhythm advantage."
+    },
+    {
+     "criterion": 4,
+     "winner": "tie",
+     "note": "Both refer to Solana as the network, not to coin price or returns."
+    },
+    {
+     "criterion": 5,
+     "winner": "tie",
+     "note": "Both are plain-language and avoid crypto jargon."
+    }
+   ],
+   "reason": "B wins on the first criterion because it gives a concrete, real-world Solana use case and a specific speed/fee outcome, while A's clever 'boring' line is more generic and could fit other fast chains.",
+   "tokens": 3557
+  }
+ ],
+ "avg_margin": 2.5,
+ "winner": "A",
+ "n_calls": 2,
+ "total_tokens": 6186
+}
