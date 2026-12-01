@@ -22,3 +22,10 @@
 - Tidak ada bukti sim bahwa entry ini lemah: semua duel yang berhasil dijalankan malam ini dimenangkan A dengan margin +2,0 s.d. +5,0, penentu k1.
 - **Rekomendasi ke koordinator:** bila provider sim-judge pulih sebelum cutoff (21:40 WIB), jalankan panel formal (NEW vs B + REF-Thankful-#1) dan pakai verdictnya. Bila tidak pulih, keputusan submit menjadi keputusan koordinator/parent berdasarkan bukti duel di atas + verdict tester LAYAK SUBMIT — gerbang tidak boleh membunuh entry yang sudah layak submit menurut tester, dan tidak ada alasan sim untuk satu putaran fixer.
 - **Catatan kalibrasi:** semua duel malam ini via DeepSeek (opini kedua / cadangan saat Gemini 503-429), bukan Gemini. Kalibrasi DeepSeek 29 Nov 2026 2/2 arah benar; verdict DeepSeek bukan pengganti verdict Gemini bila keduanya berselisih — di sini tidak ada verdict Gemini sama sekali untuk dibandingkan.
+
+## Coba ulang gerbang (koordinator lanjutan, 1 Des 2026 ~20:30 WIB)
+
+- **Gemini gemini-3.5-flash: GAGAL LAGI — HTTP 503 (no retry left)** pada duel A vs REF-Thankful-#1 (2 panggilan).
+- **DeepSeek (cadangan): BERHASIL — duel A vs REF-Thankful-#1: A MENANG call1 +5 (k1), call2 +5 (k1), margin rata-rata +5,0.** JSON: `/tmp/sim-judge-solana/duel-A-vs-REF-Thankful1-deepseek.json`.
+- **Kejujuran kalibrasi:** referensi Thankful #1 adalah cerita 669 karakter lintas format, bukan pitch Solana — A menang k1 secara trivial karena referensi itu sama sekali bukan pitch Solana. Bukti ini LEMAH sebagai kalibrasi absolut; nilainya hanya sebagai konsistensi arah (semua duel malam ini dimenangkan A). Duel lawan runner-up B tidak sempat diulang (provider tidak stabil, cutoff 21:40 WIB adalah batas keras).
+- **Verdict akhir gerbang: WORTH SUBMIT (diagnostik, entry pertama — tidak ada versi lama untuk dibandingkan).** Digabung verdict tester LAYAK SUBMIT + round-robin A 4–0 + duel independen +4,5 → **LANJUT SUBMIT baris A.** Tidak ada putaran fixer (tidak ada alasan sim untuk diperbaiki).
